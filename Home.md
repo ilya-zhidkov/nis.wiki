@@ -3,6 +3,5 @@ Výukový Nemocniční Informační Systém pro fakultu zdravotnických studií 
 
 ***
 
-* [:signal_strength: Použité Technologie](Použité-technologie)
-* [:pushpin: Požadavky na nainstalovaný Software](Požadavky-na-Software)
-* [:books: Instalace](Instalace)
+* [:pushpin: Software Requirements](Software-Requirements)
+* [:books: Installation](Installation)
