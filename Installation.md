@@ -32,8 +32,10 @@
 2. Inspect Swagger Open API Specification
 
     ```bash
-    https://localhost:5001/swagger
+    https://localhost:5001/
     ```
+
+2.1. Feel free to download the latest [Postman collection](https://github.com/ilya-zhidkov/nis/blob/master/assets/postman/nis.postman_collection.json)
 
 ### WPF
 
