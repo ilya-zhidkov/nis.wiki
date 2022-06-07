@@ -32,7 +32,7 @@
 2. Inspect Swagger Open API Specification
 
     ```bash
-    https://localhost:5001/
+    https://localhost:5001/swagger
     ```
 
 2.1. Feel free to download the latest [Postman collection](https://github.com/ilya-zhidkov/nis/blob/master/assets/postman/nis.postman_collection.json)
@@ -47,11 +47,5 @@
 ### Tests
 
    ```bash
-   # Switch to test environment
-   tests> setx ASPNETCORE_ENVIRONMENT "Test"
-   
-   # IMPORTANT! Reload the command-line window.
-   
-   # Check if the environment variable has been set.
-   tests> set ASPNETCORE_ENVIRONMENT
+   tests/Nis.{Project}.{TestType}> dotnet test    
    ```
