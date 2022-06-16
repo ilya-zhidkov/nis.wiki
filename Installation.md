@@ -47,5 +47,10 @@
 ### Tests
 
    ```bash
-   tests/Nis.{Project}.{TestType}> dotnet test    
+   tests/Nis.WpfApp.UnitTests> dotnet test
+
+   # When executing integration tests, make sure API project is running.
+   Nis.Api> dotnet watch run
+
+   tests/Nis.WpfApp.IntegrationTests> dotnet test
    ```
