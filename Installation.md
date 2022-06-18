@@ -39,7 +39,7 @@
 
 ### WPF
 
-> **_NOTE:_**  _Ensure that Web API is running!_
+> **_NOTE:_**  _Ensure that Web API is running._
 
 1. Set **Nis.WpfApp** as a startup project (if not already).
 2. Press `F5` to run in debug mode or `Ctrl + F5` to start without debugging.
@@ -49,8 +49,11 @@
    ```bash
    tests/Nis.WpfApp.UnitTests> dotnet test
 
-   # When executing integration tests, make sure API project is running.
+   # When executing WPF integration tests, make sure API project is running.
    Nis.Api> dotnet watch run
 
    tests/Nis.WpfApp.IntegrationTests> dotnet test
+
+   # API doesn't have to be running.
+   tests/Nis.Api.IntegrationTests> dotnet test
    ```
