@@ -23,19 +23,26 @@
 
 ### Web API
 
-1. Listen for changes on https://localhost:5001
+1. Ensure that self-signed certificates have been enabled
+
+    ```bash
+    dotnet dev-certs https --check
+    dotnet dev-certs https --trust
+    ```
+
+2. Listen for changes on https://localhost:5001
 
     ```bash
     Nis.Api> dotnet watch run
     ```
 
-2. Inspect Swagger Open API Specification
+2.1. Feel free to download the latest [Postman collection](https://github.com/ilya-zhidkov/nis/blob/master/assets/postman/nis.postman_collection.json)
+
+3. Inspect Swagger Open API Specification
 
     ```bash
     https://localhost:5001/swagger
     ```
-
-2.1. Feel free to download the latest [Postman collection](https://github.com/ilya-zhidkov/nis/blob/master/assets/postman/nis.postman_collection.json)
 
 ### WPF
 
