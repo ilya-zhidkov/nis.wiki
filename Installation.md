@@ -5,7 +5,7 @@
 1. Apply existing database migrations
 
     ```bash
-    Nis.Core> dotnet ef database update
+    core> dotnet ef database update
     ```
 
 2. Locate database on disk
@@ -33,7 +33,7 @@
 2. Listen for changes on https://localhost:5001
 
     ```bash
-    Nis.Api> dotnet watch run
+    api> dotnet watch run
     ```
 
 2.1. Feel free to download the latest [Postman collection](https://github.com/ilya-zhidkov/nis/blob/master/assets/postman/nis.postman_collection.json)
@@ -54,13 +54,8 @@
 ### Tests
 
    ```bash
-   tests/Nis.WpfApp.UnitTests> dotnet test
-
    # When executing WPF integration tests, make sure API project is running.
-   Nis.Api> dotnet watch run
+   api> dotnet watch run
 
-   tests/Nis.WpfApp.IntegrationTests> dotnet test
-
-   # API doesn't have to be running.
-   tests/Nis.Api.IntegrationTests> dotnet test
+   tests> dotnet test ..\Nis.sln
    ```
